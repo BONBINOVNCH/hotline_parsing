@@ -1,0 +1,166 @@
+/* --- Загальні стилі та фон --- */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #9333ea, #ec4899);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+  color: white;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.main_page {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* --- Елементи керування --- */
+.logout {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  width: 35px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.logout:hover {
+  transform: scale(1.1);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.url-form {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.send_input {
+  width: 100%;
+  max-width: 400px;
+  padding: 14px 20px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.send_button {
+  padding: 14px 28px;
+  border-radius: 12px;
+  border: none;
+  background: #ffffff;
+  color: #4f46e5;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.send_button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* --- КАСТОМНІ БІЛІ КАРТКИ --- */
+/* .hw-card {
+  background: #ffffff !important;
+  border-radius: 24px;
+  border: none;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition:
+    transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    box-shadow 0.3s;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.hw-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.hw-card-img-wrapper {
+  background: #f8fafc;
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hw-card-img {
+  max-height: 180px;
+  width: auto;
+  object-fit: contain;
+}
+
+.hw-card-body {
+  padding: 24px;
+  color: #334155;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.hw-card-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+  color: #1e293b;
+}
+
+.hw-card-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.hw-card-btn {
+  margin-top: auto;
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.hw-card-btn:hover {
+  opacity: 0.9;
+  color: white;
+} */
+
+/* --- МОДАЛЬНЕ ВІКНО --- */
+.hw-modal {
+  border-radius: 28px;
+  border: none;
+  color: #1e293b;
+}
+
+.product_img {
+  max-width: 150px;
+  display: block;
+  margin: 0 auto 20px;
+}

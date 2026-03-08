@@ -1,0 +1,146 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.container {
+  width: 400px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #2a5298;
+  outline: none;
+  box-shadow: 0 0 5px rgba(42, 82, 152, 0.3);
+}
+
+button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.send_button {
+  background: #2a5298;
+  color: white;
+}
+
+.send_button:hover {
+  background: #1e3c72;
+}
+
+#auth {
+  background: #28a745;
+  color: white;
+}
+
+#auth:hover {
+  background: #1e7e34;
+}
+
+#log {
+  background: #17a2b8;
+  color: white;
+}
+
+#log:hover {
+  background: #117a8b;
+}
+
+.url-form {
+  display: none;
+}
+
+.url-form.active {
+  display: block;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+label {
+  font-size: 13px;
+  color: #555;
+}
+
+.rules {
+  display: none;
+}
+.list {
+  margin-left: 20px;
+}
+
+.rules {
+  display: none;
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+
+.rules.show {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.list li {
+  transition: color 0.3s ease;
+}
+
+progress {
+  width: 100%;
+  height: 15px;
+  transition: all 0.4s ease;
+}
+
+progress {
+  border-radius: 7px;
+}
+progress::-webkit-progress-bar {
+  background-color: #444;
+  border-radius: 10px;
+}
+
+progress::-webkit-progress-value {
+  background-color: #00ff99;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
